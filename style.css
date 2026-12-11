@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    line-height: 1.6;
+}
+
+header {
+    background-color: purple;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    margin: 5px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: bisque;
+    color: #333;
+    border-radius: 5px;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+}
+
+#skills {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    color: black;
+}
+
+#skills ul {
+    list-style-position: inside;
+}
+
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1 1 250px;
+}
+
+form {
+    background-color: antiquewhite;
+    margin: 20px auto;
+    max-width: 400px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+label {
+    display: block;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: aqua;
+    margin: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: darkolivegreen;
+    padding: 20px;
+    border: none;
+}
+
+button:hover {
+    background-color: darkolivegreen;
+    color: aqua;
+}
+
+footer {
+    background-color: purple;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    section {
+        margin: 10px;
+    }
+}
+
